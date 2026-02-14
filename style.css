@@ -1,0 +1,68 @@
+body {
+    background-color: #0b0e14;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    height: 100 vh;
+    width: 240px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #111827;
+    padding-top: 20px;
+    border-right: 1px solid #1f2937;
+}
+
+.sidebar h4 {
+    color: #9ca3af;
+    padding: 0 25px;
+    margin-bottom: 30px;
+}
+
+.sidebar .nav-link {
+    color: #9ca3af;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Content */
+.main-content {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+/* Cards */
+.card-stats {
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.bg-dark-blue { background-color: #1e3a8a; }
+.bg-dark-green { background-color: #065f46; }
+
+/* Table */
+.table-dark-custom {
+    background-color: #111827;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+}
+
+.table-dark-custom thead {
+    background-color: #1f2937;
+}
+
+.table-dark-custom td, .table-dark-custom th {
+    border-color: #1f2937;
+    color: #d1d5db;
+    padding: 15px;
+}
